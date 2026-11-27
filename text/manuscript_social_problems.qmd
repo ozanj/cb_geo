@@ -38,17 +38,12 @@ filters:
 knitr::opts_chunk$set(echo = F, message = F, warning = F)
 ```
 
-```{=html}
-<!-- 
+# Abstract {.unnumbered}
 
-ABSTRACT; SOCIAL PROBLEMS LIMIT = 200 WORDS
-[main thesis: CB+ Geomarkets are an intermediary connecting stratified geography to organizational action] 
+Racial and socioeconomic inequality in college access is rooted in residential stratification. Yet scholarship at the nexus of college access and college behavior overlooks infrastructures that translate places and populations into actionable recruiting markets. Drawing on the market devices framework, we argue that College Board recruiting products mediate stratified geography and organizational action. Geomarkets are proprietary recruiting territories conceived from class-centered understandings of student demand. Geomarkets became search filters within the College Board Student Search Service, enabling colleges to purchase the contact information of students who live in particular Geomarkets. We analyze actual student-list purchases that included all Geomarkets in a metropolitan area, in order to compare which students would be included or excluded had colleges selected different Geomarkets. We show that Geomarkets partition academically similar prospects into racially and socioeconomically distinct pools. In Chicago, excluding the "City of Chicago" Geomarket disproportionately reduces the representation of Black, Hispanic, and first-generation Asian prospects. Across metropolitan areas, filtering toward affluent Geomarkets can disproportionately exclude academically competitive Black, Hispanic, and first-generation prospects, with exclusion patterns reflecting local racial and socioeconomic geography. These findings push college access scholarship upstream, to the intermediary products that structure which prospects become visible to which colleges.
 
-Racial and socioeconomic inequality in college access is rooted in residential stratification. Yet scholarship at the nexus of college access and college behavior overlooks infrastructures that translate places and populations into actionable recruiting markets. Drawing on the market devices framework, we argue that College Board recruiting products mediate stratified geography and organizational action. Geomarkets are proprietary recruiting territories conceived from class-centered understandings of student demand. Geomarkets became search filters within the College Board Student Search Service, enabling colleges to purchase the contact information of students who live in particular Geomarkets. We analyze actual student-list purchases that included all Geomarkets in a metropolitan area, in order to compare which students would be included or excluded if colleges selected different Geomarkets.  We show that Geomarkets partition academically similar prospects into racially and socioeconomically distinct pools. In Chicago, excluding the "City of Chicago" Geomarket disproportionately reduces the representation of Black, Hispanic, and first-generation Asian prospects. Across metropolitan areas, filtering toward affluent Geomarkets can disproportionately exclude academically competitive Black, Hispanic, and first-generation prospects, with exclusion patterns reflecting local racial and socioeconomic geography. These findings push college access scholarship upstream, to the intermediary products that structure which prospects become visible to which colleges.
- -->
-```
+{{< pagebreak >}}
 
-\newpage
 \pagenumbering{gobble}
 \pagenumbering{arabic}
 
