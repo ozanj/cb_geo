@@ -6,6 +6,7 @@ csl: ./../assets/bib/american-sociological-association.csl
 format:
   docx:
     reference-doc: custom-reference-v2.docx
+    prefer-html: true # this is a temporary fix for kableExtra() functions that are not playing well with ms word.
   pdf:
     documentclass: article
     #papersize: letter
