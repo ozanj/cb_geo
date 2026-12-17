@@ -1,0 +1,94 @@
+---
+format:
+  pdf:
+    documentclass: article
+    pdf-engine: xelatex
+    papersize: letter
+    fontsize: 11pt
+    geometry:
+      - margin=1in
+    number-sections: false
+    toc: false
+    colorlinks: false
+    include-in-header:
+      text: |
+        \usepackage{parskip}
+        \setlength{\parindent}{0pt}
+        \setlength{\parskip}{0.65\baselineskip}
+        \pagestyle{empty}
+editor: source
+lang: en-US
+# Update this date before submitting the letter.
+letter-date: "December 16, 2026"
+---
+
+```{=latex}
+\begin{flushright}
+\begin{minipage}{3.7in}
+\raggedleft
+```
+
+**Ozan Jaquette**\
+University of California, Los Angeles\
+School of Education & Information Studies\
+[ozanj@ucla.edu](mailto:ozanj@ucla.edu)
+
+{{< meta letter-date >}}
+
+```{=latex}
+\end{minipage}
+\end{flushright}
+\vspace{1\baselineskip}
+```
+
+Editors\
+*Socio-Economic Review*
+
+**Re: Manuscript submission to *Socio-Economic Review***
+
+<!-- You may add the manuscript title to the subject line once finalized. -->
+
+Dear Editors,
+
+<!-- EDITOR LETTER STRATEGY NOTE: December 16, 2026
+
+Firm claim: The manuscript uses economic sociology, particularly the market
+devices framework, to contribute to the sociology of education subfield by
+moving inquiry upstream to the intermediary products that enable organizational
+action and structure which prospects become visible to colleges.
+
+Potential contribution to economic sociology: Showing the distributional
+consequences of market-device affordances. Signal this as a potential
+contribution for the editor to consider while taking a firm stand on the
+contribution to sociology of education.
+
+Plan: After explaining the paper and its research question, copy the following
+causal-design paragraph verbatim into the letter. This preserves the author's
+latest wording from this chat, which may differ from the current methods text.
+This is a drafting note, not yet part of the visible letter.
+
+AUTHOR'S CURRENT CAUSAL-DESIGN PARAGRAPH:
+
+Whereas RQ1 and RQ2 describe the distribution of prospects, RQ3 establishes the causal consequences of selecting particular filter affordances built into the Student Search Service product. Our causal interpretation rests on the selection mechanism that generates the purchased list [@hedstrom_ylikoski_2010]. Typical causal designs in social science research estimate causal effects by creating a comparison group that is a substitute for the counterfactual and then comparing the outcome between the treated group and the comparison group [@RN3031]. Our research design differs in that we directly reconstruct the counterfactual lists. Because our purchases cover all Geomarkets in a metropolitan area, we can apply alternative Geomarket selections to the same eligible prospect pool and reconstruct the lists each selection would produce, holding all other search filter criteria fixed. For RQ3, the differences between these lists identify the causal effects of Geomarket selection on racial/ethnic and first-generation representation. Descriptive calculations suffice because the alternative outputs follow from the same selection rule applied to the same underlying records. The selection rule is straightforward; its distributional consequences depend on the empirical geography of eligible students. The important caveat is that our results indicate what would happen if particular Geomarkets were excluded rather than what did happen. In our sample of student list purchases that did filter on Geomarket, we often observe colleges selecting affluent Geomarkets but excluding less affluent Geomarkets, as described below. Therefore, our hypothetical causal analyses estimate the effect of behavior we observe in the wild.
+
+-->
+
+<!-- LETTER BODY: Add your text here as ordinary Markdown paragraphs.
+
+The notes at the top of manuscript_socio_economic_review.qmd are brainstorming
+and have deliberately not been copied into this letter.
+
+When adding the body, remove the optional blank-space block immediately below.
+-->
+
+```{=latex}
+\vspace{2\baselineskip}
+```
+
+Sincerely,
+
+Ozan Jaquette\
+Associate Professor of Education\
+Associate Professor of Information Studies (by courtesy)\
+University of California, Los Angeles\
+On behalf of all authors
