@@ -1,4 +1,7 @@
 ---
+bibliography: ./../assets/bib/cb_geomarket_bib_asa.bib
+csl: ./../assets/bib/american-sociological-association.csl
+reference-section-title: References
 format:
   pdf:
     documentclass: article
@@ -18,8 +21,6 @@ format:
         \pagestyle{empty}
 editor: source
 lang: en-US
-# Update this date before submitting the letter.
-letter-date: "December 16, 2026"
 ---
 
 ```{=latex}
@@ -30,10 +31,9 @@ letter-date: "December 16, 2026"
 
 **Ozan Jaquette**\
 University of California, Los Angeles\
-School of Education & Information Studies\
 [ozanj@ucla.edu](mailto:ozanj@ucla.edu)
 
-{{< meta letter-date >}}
+\today
 
 ```{=latex}
 \end{minipage}
@@ -50,36 +50,26 @@ Editors\
 
 Dear Editors,
 
-<!-- EDITOR LETTER STRATEGY NOTE: December 16, 2026
+<!-- Original opening before title update, December 18, 2026
 
-Firm claim: The manuscript uses economic sociology, particularly the market
-devices framework, to contribute to the sociology of education subfield by
-moving inquiry upstream to the intermediary products that enable organizational
-action and structure which prospects become visible to colleges.
-
-Potential contribution to economic sociology: Showing the distributional
-consequences of market-device affordances. Signal this as a potential
-contribution for the editor to consider while taking a firm stand on the
-contribution to sociology of education.
-
-Plan: After explaining the paper and its research question, copy the following
-causal-design paragraph verbatim into the letter. This preserves the author's
-latest wording from this chat, which may differ from the current methods text.
-This is a drafting note, not yet part of the visible letter.
-
-AUTHOR'S CURRENT CAUSAL-DESIGN PARAGRAPH:
-
-Whereas RQ1 and RQ2 describe the distribution of prospects, RQ3 establishes the causal consequences of selecting particular filter affordances built into the Student Search Service product. Our causal interpretation rests on the selection mechanism that generates the purchased list [@hedstrom_ylikoski_2010]. Typical causal designs in social science research estimate causal effects by creating a comparison group that is a substitute for the counterfactual and then comparing the outcome between the treated group and the comparison group [@RN3031]. Our research design differs in that we directly reconstruct the counterfactual lists. Because our purchases cover all Geomarkets in a metropolitan area, we can apply alternative Geomarket selections to the same eligible prospect pool and reconstruct the lists each selection would produce, holding all other search filter criteria fixed. For RQ3, the differences between these lists identify the causal effects of Geomarket selection on racial/ethnic and first-generation representation. Descriptive calculations suffice because the alternative outputs follow from the same selection rule applied to the same underlying records. The selection rule is straightforward; its distributional consequences depend on the empirical geography of eligible students. The important caveat is that our results indicate what would happen if particular Geomarkets were excluded rather than what did happen. In our sample of student list purchases that did filter on Geomarket, we often observe colleges selecting affluent Geomarkets but excluding less affluent Geomarkets, as described below. Therefore, our hypothetical causal analyses estimate the effect of behavior we observe in the wild.
+We submit “Structuring College Access: The Market Segment Model and College Board Geomarkets” for consideration by *Socio-Economic Review*. Drawing on the market devices framework, we argue that market devices developed by College Board mediate between stratified geography and organizational action by colleges looking for customers. Whereas prior supply-side scholarship on college access analyzes organizational behavior, this study investigates the distributional consequences of a product colleges use to identify and target prospective students. 
 
 -->
 
-<!-- LETTER BODY: Add your text here as ordinary Markdown paragraphs.
+We submit “Making Exclusion Actionable: Geographic Market Devices for Identifying Prospective College Students” for consideration by *Socio-Economic Review*. Drawing on the market devices framework, we argue that market devices developed by College Board mediate between stratified geography and organizational action by colleges looking for customers. Whereas prior supply-side scholarship on college access analyzes organizational behavior, this study investigates the distributional consequences of a product colleges use to identify and target prospective students. 
 
-The notes at the top of manuscript_socio_economic_review.qmd are brainstorming
-and have deliberately not been copied into this letter.
+The College Board Student Search Service product sells "student lists" containing the contact information of prospective students who meet "search filter" criteria selected by colleges (in the U.S., all selective colleges and most non-selective colleges purchase student lists from College Board each year). Geomarkets are proprietary geographies -- conceived by College Board and a consortium of selective colleges -- that slice metropolitan areas into smaller recruiting territories. College Board made Geomarkets a search filter in the Student Search Service. We investigate how Geomarket filtering shapes the racial/ethnic and first-generation composition of academically similar prospect pools made visible to colleges.
 
-When adding the body, remove the optional blank-space block immediately below.
--->
+We utilized public records requests to collect data about student lists purchased by public universities in several states. This was a gnarly data collection process, requiring the pro bono assistance of four multinational law firms. About 13% of student list purchases in our sample utilized the Geomarket filter. However, our empirical analyses utilize student-level data from purchases that included *all* Geomarkets associated with a metropolitan area in order to investigate the distributional consequences of the selection device. We investigate three questions, paraphrased here: RQ1: What is the composition (race/ethnicity, first-generation status) of each Geomarket? RQ2: Where does each group (race/ethnicity, first-generation status) come from? RQ3: What happens when a Geomarket is excluded?
+
+I am confident that this manuscript makes an important, path-breaking contribution to the sociology of education subfield. This field -- and the broader interdisciplinary field of education research -- is stuck because only schools, students, teachers, and policies are legitimate objects of research. Legitimate scholarship in sociology of education utilizes paradigms from the sociology of organizations to study how college behavior responds to external pressures and expectations, but scholarship has largely ignored the third-party vendors, products, and infrastructures that make certain organizational actions possible. Our manuscript was desk-rejected with the following rationale: "While there is some sociological framing in the paper, it is also very focused on 'market devices' and the College Board Geomarket product. This focus seemed rather narrow, and the contribution to our subfield seemed minimal." The market devices perspective from economic sociology is suited to interrogating discrete tools utilized by organizational actors but is not deemed a legitimate framework, which explains why sociology of education missed the software-as-a-service revolution. Moreover, the editor does not understand that College Board Geomarkets are analyzed as one example of a broader set of products that utilize segregated geography and other manifestations of structural inequality to allocate opportunities and interventions.
+
+Although this manuscript utilizes economic sociology to make a novel contribution to sociology of education, I am less confident that it makes a novel contribution to economic sociology. In this regard, the manuscript is similar to the *SER* article by @musselin2018competition. I do believe our article is a fun example of how a market device conceived within an elite network became a selection device utilized by the population of U.S. colleges. One potential contribution to economic sociology is that, for RQ3, I calculate the **causal effects** of market-device affordances on the racial and class composition of people who are targeted for an intervention. Although the analyses are descriptive, the research design makes the results causal. I paste the substantive explanation here:
+
+> Whereas RQ1 and RQ2 describe the distribution of prospects, RQ3 establishes the causal consequences of selecting particular filter affordances built into the Student Search Service product. Our causal interpretation rests on the mechanical relationship (like flipping a light switch) between Geomarket filter choice ($X$) and purchased-list composition ($Y$). This choice determines which eligible prospects are included or excluded \ldots Typical causal inference designs in social science research proceed by creating a comparison group that serves as a substitute for the counterfactual and then comparing outcomes between the treated and comparison groups [@RN3031; @hedstrom_ylikoski_2010]. Our research design differs in that we directly reconstruct the counterfactual lists. Because our purchases cover all Geomarkets in a metropolitan area, we can apply alternative Geomarket filter selections to the same eligible prospect pool and reconstruct the student lists each selection would produce, holding all other search filter criteria fixed. In turn, simple descriptive statistics comparing lists produced by alternative filter selections identify the causal effects of Geomarket selection on racial/ethnic and first-generation representation. An important caveat is that our results indicate what *would* happen if particular Geomarkets were excluded rather than what *did* happen \ldots Our sample of student list purchases that actually filtered on Geomarkets contains more instances of colleges selecting affluent Geomarkets while excluding less affluent ones than vice versa. Therefore, our hypothetical causal analyses estimate the effect of behavior we observe in the wild.
+
+In closing, my immediate goal is that this manuscript be sent out to external reviewers. I "discovered" the market devices literature because frameworks commonly used in sociology of education could not unpack this weird assemblage of tools I stumbled upon while collecting data about college recruiting behavior. If sociology of education fails to incorporate the market devices literature and related literatures from economic sociology, it will continue to ignore the growing role of third-party vendors, products, and infrastructures in education. *SER* can benefit the broader discipline of sociology by publishing scholarship that shows how economic sociology can advance the frontier of other subfields in sociology.
+
 
 ```{=latex}
 \vspace{2\baselineskip}

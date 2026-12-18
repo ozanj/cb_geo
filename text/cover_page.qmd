@@ -1,6 +1,7 @@
 ---
 title: "Making Exclusion Actionable: Geographic Market Devices for Identifying Prospective College Students"
-author: ["Ozan Jaquette (UCLA)*", "Karina Salazar (University of Arizona)", "Crystal Han (Stanford University)"]
+# Original author: ["Ozan Jaquette (UCLA)*", "Karina Salazar (University of Arizona)", "Crystal Han (Stanford University)"]
+author: ["Ozan Jaquette (University of California, Los Angeles)*", "Karina Salazar (University of Arizona)", "Crystal Han (Stanford University)"]
 format:
   # pdf
   docx:
@@ -30,6 +31,6 @@ geometry:
 
 **Address**: Moore Hall 3038, 405 Hilgard Avenue, Los Angeles, CA 90095-1521
 
-**Phone**: (310) 206-3030
+**Phone**: 734.709.3835
 
 **Email**: ozanj@ucla.edu
